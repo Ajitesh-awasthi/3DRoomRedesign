@@ -1,0 +1,713 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AD4FC4BF2EC9C2F80030A0C6 /* Table_Round.usdz in Resources */ = {isa = PBXBuildFile; fileRef = AD4FC4BE2EC9C2F80030A0C6 /* Table_Round.usdz */; };
+		AD4FC4C02EC9C2F80030A0C6 /* BookShelf 2.usdz in Resources */ = {isa = PBXBuildFile; fileRef = AD4FC4B92EC9C2F80030A0C6 /* BookShelf 2.usdz */; };
+		AD4FC4C12EC9C2F80030A0C6 /* Study_Chair 2.usdz in Resources */ = {isa = PBXBuildFile; fileRef = AD4FC4BC2EC9C2F80030A0C6 /* Study_Chair 2.usdz */; };
+		AD4FC4C22EC9C2F80030A0C6 /* Lamp_Floor 2.usdz in Resources */ = {isa = PBXBuildFile; fileRef = AD4FC4BA2EC9C2F80030A0C6 /* Lamp_Floor 2.usdz */; };
+		AD4FC4C32EC9C2F80030A0C6 /* sofa 2.usdz in Resources */ = {isa = PBXBuildFile; fileRef = AD4FC4BB2EC9C2F80030A0C6 /* sofa 2.usdz */; };
+		AD4FC4C42EC9C2F80030A0C6 /* Study_Table 2.usdz in Resources */ = {isa = PBXBuildFile; fileRef = AD4FC4BD2EC9C2F80030A0C6 /* Study_Table 2.usdz */; };
+		AD4FC4C52EC9C2F80030A0C6 /* Table_Round.usdz in Resources */ = {isa = PBXBuildFile; fileRef = AD4FC4BE2EC9C2F80030A0C6 /* Table_Round.usdz */; };
+		AD4FC4C62EC9C2F80030A0C6 /* BookShelf 2.usdz in Resources */ = {isa = PBXBuildFile; fileRef = AD4FC4B92EC9C2F80030A0C6 /* BookShelf 2.usdz */; };
+		AD4FC4C72EC9C2F80030A0C6 /* Study_Chair 2.usdz in Resources */ = {isa = PBXBuildFile; fileRef = AD4FC4BC2EC9C2F80030A0C6 /* Study_Chair 2.usdz */; };
+		AD4FC4C82EC9C2F80030A0C6 /* Lamp_Floor 2.usdz in Resources */ = {isa = PBXBuildFile; fileRef = AD4FC4BA2EC9C2F80030A0C6 /* Lamp_Floor 2.usdz */; };
+		AD4FC4C92EC9C2F80030A0C6 /* sofa 2.usdz in Resources */ = {isa = PBXBuildFile; fileRef = AD4FC4BB2EC9C2F80030A0C6 /* sofa 2.usdz */; };
+		AD4FC4CA2EC9C2F80030A0C6 /* Study_Table 2.usdz in Resources */ = {isa = PBXBuildFile; fileRef = AD4FC4BD2EC9C2F80030A0C6 /* Study_Table 2.usdz */; };
+		AD4FC4CB2EC9C2F80030A0C6 /* Table_Round.usdz in Resources */ = {isa = PBXBuildFile; fileRef = AD4FC4BE2EC9C2F80030A0C6 /* Table_Round.usdz */; };
+		AD4FC4CC2EC9C2F80030A0C6 /* BookShelf 2.usdz in Resources */ = {isa = PBXBuildFile; fileRef = AD4FC4B92EC9C2F80030A0C6 /* BookShelf 2.usdz */; };
+		AD4FC4CD2EC9C2F80030A0C6 /* Study_Chair 2.usdz in Resources */ = {isa = PBXBuildFile; fileRef = AD4FC4BC2EC9C2F80030A0C6 /* Study_Chair 2.usdz */; };
+		AD4FC4CE2EC9C2F80030A0C6 /* Lamp_Floor 2.usdz in Resources */ = {isa = PBXBuildFile; fileRef = AD4FC4BA2EC9C2F80030A0C6 /* Lamp_Floor 2.usdz */; };
+		AD4FC4CF2EC9C2F80030A0C6 /* sofa 2.usdz in Resources */ = {isa = PBXBuildFile; fileRef = AD4FC4BB2EC9C2F80030A0C6 /* sofa 2.usdz */; };
+		AD4FC4D02EC9C2F80030A0C6 /* Study_Table 2.usdz in Resources */ = {isa = PBXBuildFile; fileRef = AD4FC4BD2EC9C2F80030A0C6 /* Study_Table 2.usdz */; };
+		AD4FC4D22EC9C54A0030A0C6 /* Painting.usdz in Resources */ = {isa = PBXBuildFile; fileRef = AD4FC4D12EC9C54A0030A0C6 /* Painting.usdz */; };
+		AD4FC4D32EC9C54A0030A0C6 /* Painting.usdz in Resources */ = {isa = PBXBuildFile; fileRef = AD4FC4D12EC9C54A0030A0C6 /* Painting.usdz */; };
+		AD4FC4D42EC9C54A0030A0C6 /* Painting.usdz in Resources */ = {isa = PBXBuildFile; fileRef = AD4FC4D12EC9C54A0030A0C6 /* Painting.usdz */; };
+		AD4FC4D92EC9C5620030A0C6 /* Bed.usdz in Resources */ = {isa = PBXBuildFile; fileRef = AD4FC4D52EC9C5620030A0C6 /* Bed.usdz */; };
+		AD4FC4DA2EC9C5620030A0C6 /* Wall_Clock.usdz in Resources */ = {isa = PBXBuildFile; fileRef = AD4FC4D72EC9C5620030A0C6 /* Wall_Clock.usdz */; };
+		AD4FC4DB2EC9C5620030A0C6 /* WardRobe.usdz in Resources */ = {isa = PBXBuildFile; fileRef = AD4FC4D82EC9C5620030A0C6 /* WardRobe.usdz */; };
+		AD4FC4DC2EC9C5620030A0C6 /* Pot.usdz in Resources */ = {isa = PBXBuildFile; fileRef = AD4FC4D62EC9C5620030A0C6 /* Pot.usdz */; };
+		AD4FC4DD2EC9C5620030A0C6 /* Bed.usdz in Resources */ = {isa = PBXBuildFile; fileRef = AD4FC4D52EC9C5620030A0C6 /* Bed.usdz */; };
+		AD4FC4DE2EC9C5620030A0C6 /* Wall_Clock.usdz in Resources */ = {isa = PBXBuildFile; fileRef = AD4FC4D72EC9C5620030A0C6 /* Wall_Clock.usdz */; };
+		AD4FC4DF2EC9C5620030A0C6 /* WardRobe.usdz in Resources */ = {isa = PBXBuildFile; fileRef = AD4FC4D82EC9C5620030A0C6 /* WardRobe.usdz */; };
+		AD4FC4E02EC9C5620030A0C6 /* Pot.usdz in Resources */ = {isa = PBXBuildFile; fileRef = AD4FC4D62EC9C5620030A0C6 /* Pot.usdz */; };
+		AD4FC4E12EC9C5620030A0C6 /* Bed.usdz in Resources */ = {isa = PBXBuildFile; fileRef = AD4FC4D52EC9C5620030A0C6 /* Bed.usdz */; };
+		AD4FC4E22EC9C5620030A0C6 /* Wall_Clock.usdz in Resources */ = {isa = PBXBuildFile; fileRef = AD4FC4D72EC9C5620030A0C6 /* Wall_Clock.usdz */; };
+		AD4FC4E32EC9C5620030A0C6 /* WardRobe.usdz in Resources */ = {isa = PBXBuildFile; fileRef = AD4FC4D82EC9C5620030A0C6 /* WardRobe.usdz */; };
+		AD4FC4E42EC9C5620030A0C6 /* Pot.usdz in Resources */ = {isa = PBXBuildFile; fileRef = AD4FC4D62EC9C5620030A0C6 /* Pot.usdz */; };
+		AD4FC4E62EC9C5900030A0C6 /* Dressing_Table.usdz in Resources */ = {isa = PBXBuildFile; fileRef = AD4FC4E52EC9C5900030A0C6 /* Dressing_Table.usdz */; };
+		AD4FC4E72EC9C5900030A0C6 /* Dressing_Table.usdz in Resources */ = {isa = PBXBuildFile; fileRef = AD4FC4E52EC9C5900030A0C6 /* Dressing_Table.usdz */; };
+		AD4FC4E82EC9C5900030A0C6 /* Dressing_Table.usdz in Resources */ = {isa = PBXBuildFile; fileRef = AD4FC4E52EC9C5900030A0C6 /* Dressing_Table.usdz */; };
+		AD7215572EC5CB1B0010D686 /* 3d.usdz in Resources */ = {isa = PBXBuildFile; fileRef = AD7215562EC5CB1B0010D686 /* 3d.usdz */; };
+		AD7215582EC5CB1B0010D686 /* 3d.usdz in Resources */ = {isa = PBXBuildFile; fileRef = AD7215562EC5CB1B0010D686 /* 3d.usdz */; };
+		AD7215592EC5CB1B0010D686 /* 3d.usdz in Resources */ = {isa = PBXBuildFile; fileRef = AD7215562EC5CB1B0010D686 /* 3d.usdz */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		AD6AA8782EC5C67E00A5A9D4 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AD6AA8612EC5C67A00A5A9D4 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AD6AA8682EC5C67A00A5A9D4;
+			remoteInfo = "3d application";
+		};
+		AD6AA8822EC5C67E00A5A9D4 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AD6AA8612EC5C67A00A5A9D4 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AD6AA8682EC5C67A00A5A9D4;
+			remoteInfo = "3d application";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		AD4FC4B52EC9B5AB0030A0C6 /* Untitled.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Untitled.swift; sourceTree = "<group>"; };
+		AD4FC4B92EC9C2F80030A0C6 /* BookShelf 2.usdz */ = {isa = PBXFileReference; lastKnownFileType = file; path = "BookShelf 2.usdz"; sourceTree = "<group>"; };
+		AD4FC4BA2EC9C2F80030A0C6 /* Lamp_Floor 2.usdz */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Lamp_Floor 2.usdz"; sourceTree = "<group>"; };
+		AD4FC4BB2EC9C2F80030A0C6 /* sofa 2.usdz */ = {isa = PBXFileReference; lastKnownFileType = file; path = "sofa 2.usdz"; sourceTree = "<group>"; };
+		AD4FC4BC2EC9C2F80030A0C6 /* Study_Chair 2.usdz */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Study_Chair 2.usdz"; sourceTree = "<group>"; };
+		AD4FC4BD2EC9C2F80030A0C6 /* Study_Table 2.usdz */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Study_Table 2.usdz"; sourceTree = "<group>"; };
+		AD4FC4BE2EC9C2F80030A0C6 /* Table_Round.usdz */ = {isa = PBXFileReference; lastKnownFileType = file; path = Table_Round.usdz; sourceTree = "<group>"; };
+		AD4FC4D12EC9C54A0030A0C6 /* Painting.usdz */ = {isa = PBXFileReference; lastKnownFileType = file; path = Painting.usdz; sourceTree = "<group>"; };
+		AD4FC4D52EC9C5620030A0C6 /* Bed.usdz */ = {isa = PBXFileReference; lastKnownFileType = file; path = Bed.usdz; sourceTree = "<group>"; };
+		AD4FC4D62EC9C5620030A0C6 /* Pot.usdz */ = {isa = PBXFileReference; lastKnownFileType = file; path = Pot.usdz; sourceTree = "<group>"; };
+		AD4FC4D72EC9C5620030A0C6 /* Wall_Clock.usdz */ = {isa = PBXFileReference; lastKnownFileType = file; path = Wall_Clock.usdz; sourceTree = "<group>"; };
+		AD4FC4D82EC9C5620030A0C6 /* WardRobe.usdz */ = {isa = PBXFileReference; lastKnownFileType = file; path = WardRobe.usdz; sourceTree = "<group>"; };
+		AD4FC4E52EC9C5900030A0C6 /* Dressing_Table.usdz */ = {isa = PBXFileReference; lastKnownFileType = file; path = Dressing_Table.usdz; sourceTree = "<group>"; };
+		AD6AA8692EC5C67A00A5A9D4 /* 3d application.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "3d application.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		AD6AA8772EC5C67E00A5A9D4 /* 3d applicationTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "3d applicationTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		AD6AA8812EC5C67E00A5A9D4 /* 3d applicationUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "3d applicationUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		AD7215562EC5CB1B0010D686 /* 3d.usdz */ = {isa = PBXFileReference; lastKnownFileType = file; path = 3d.usdz; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		AD6AA86B2EC5C67A00A5A9D4 /* 3d application */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "3d application";
+			sourceTree = "<group>";
+		};
+		AD6AA87A2EC5C67E00A5A9D4 /* 3d applicationTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "3d applicationTests";
+			sourceTree = "<group>";
+		};
+		AD6AA8842EC5C67E00A5A9D4 /* 3d applicationUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "3d applicationUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AD6AA8662EC5C67A00A5A9D4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AD6AA8742EC5C67E00A5A9D4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AD6AA87E2EC5C67E00A5A9D4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AD6AA8602EC5C67A00A5A9D4 = {
+			isa = PBXGroup;
+			children = (
+				AD4FC4B52EC9B5AB0030A0C6 /* Untitled.swift */,
+				AD6AA86B2EC5C67A00A5A9D4 /* 3d application */,
+				AD6AA87A2EC5C67E00A5A9D4 /* 3d applicationTests */,
+				AD6AA8842EC5C67E00A5A9D4 /* 3d applicationUITests */,
+				AD6AA86A2EC5C67A00A5A9D4 /* Products */,
+				AD7215562EC5CB1B0010D686 /* 3d.usdz */,
+				AD4FC4B92EC9C2F80030A0C6 /* BookShelf 2.usdz */,
+				AD4FC4BA2EC9C2F80030A0C6 /* Lamp_Floor 2.usdz */,
+				AD4FC4BB2EC9C2F80030A0C6 /* sofa 2.usdz */,
+				AD4FC4BC2EC9C2F80030A0C6 /* Study_Chair 2.usdz */,
+				AD4FC4BD2EC9C2F80030A0C6 /* Study_Table 2.usdz */,
+				AD4FC4BE2EC9C2F80030A0C6 /* Table_Round.usdz */,
+				AD4FC4D12EC9C54A0030A0C6 /* Painting.usdz */,
+				AD4FC4D52EC9C5620030A0C6 /* Bed.usdz */,
+				AD4FC4D62EC9C5620030A0C6 /* Pot.usdz */,
+				AD4FC4D72EC9C5620030A0C6 /* Wall_Clock.usdz */,
+				AD4FC4D82EC9C5620030A0C6 /* WardRobe.usdz */,
+				AD4FC4E52EC9C5900030A0C6 /* Dressing_Table.usdz */,
+			);
+			sourceTree = "<group>";
+		};
+		AD6AA86A2EC5C67A00A5A9D4 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AD6AA8692EC5C67A00A5A9D4 /* 3d application.app */,
+				AD6AA8772EC5C67E00A5A9D4 /* 3d applicationTests.xctest */,
+				AD6AA8812EC5C67E00A5A9D4 /* 3d applicationUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AD6AA8682EC5C67A00A5A9D4 /* 3d application */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AD6AA88B2EC5C67E00A5A9D4 /* Build configuration list for PBXNativeTarget "3d application" */;
+			buildPhases = (
+				AD6AA8652EC5C67A00A5A9D4 /* Sources */,
+				AD6AA8662EC5C67A00A5A9D4 /* Frameworks */,
+				AD6AA8672EC5C67A00A5A9D4 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				AD6AA86B2EC5C67A00A5A9D4 /* 3d application */,
+			);
+			name = "3d application";
+			packageProductDependencies = (
+			);
+			productName = "3d application";
+			productReference = AD6AA8692EC5C67A00A5A9D4 /* 3d application.app */;
+			productType = "com.apple.product-type.application";
+		};
+		AD6AA8762EC5C67E00A5A9D4 /* 3d applicationTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AD6AA88E2EC5C67E00A5A9D4 /* Build configuration list for PBXNativeTarget "3d applicationTests" */;
+			buildPhases = (
+				AD6AA8732EC5C67E00A5A9D4 /* Sources */,
+				AD6AA8742EC5C67E00A5A9D4 /* Frameworks */,
+				AD6AA8752EC5C67E00A5A9D4 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AD6AA8792EC5C67E00A5A9D4 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				AD6AA87A2EC5C67E00A5A9D4 /* 3d applicationTests */,
+			);
+			name = "3d applicationTests";
+			packageProductDependencies = (
+			);
+			productName = "3d applicationTests";
+			productReference = AD6AA8772EC5C67E00A5A9D4 /* 3d applicationTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		AD6AA8802EC5C67E00A5A9D4 /* 3d applicationUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AD6AA8912EC5C67E00A5A9D4 /* Build configuration list for PBXNativeTarget "3d applicationUITests" */;
+			buildPhases = (
+				AD6AA87D2EC5C67E00A5A9D4 /* Sources */,
+				AD6AA87E2EC5C67E00A5A9D4 /* Frameworks */,
+				AD6AA87F2EC5C67E00A5A9D4 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AD6AA8832EC5C67E00A5A9D4 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				AD6AA8842EC5C67E00A5A9D4 /* 3d applicationUITests */,
+			);
+			name = "3d applicationUITests";
+			packageProductDependencies = (
+			);
+			productName = "3d applicationUITests";
+			productReference = AD6AA8812EC5C67E00A5A9D4 /* 3d applicationUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AD6AA8612EC5C67A00A5A9D4 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					AD6AA8682EC5C67A00A5A9D4 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					AD6AA8762EC5C67E00A5A9D4 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = AD6AA8682EC5C67A00A5A9D4;
+					};
+					AD6AA8802EC5C67E00A5A9D4 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = AD6AA8682EC5C67A00A5A9D4;
+					};
+				};
+			};
+			buildConfigurationList = AD6AA8642EC5C67A00A5A9D4 /* Build configuration list for PBXProject "3d application" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = AD6AA8602EC5C67A00A5A9D4;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = AD6AA86A2EC5C67A00A5A9D4 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AD6AA8682EC5C67A00A5A9D4 /* 3d application */,
+				AD6AA8762EC5C67E00A5A9D4 /* 3d applicationTests */,
+				AD6AA8802EC5C67E00A5A9D4 /* 3d applicationUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AD6AA8672EC5C67A00A5A9D4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AD4FC4CB2EC9C2F80030A0C6 /* Table_Round.usdz in Resources */,
+				AD4FC4D32EC9C54A0030A0C6 /* Painting.usdz in Resources */,
+				AD4FC4CC2EC9C2F80030A0C6 /* BookShelf 2.usdz in Resources */,
+				AD4FC4CD2EC9C2F80030A0C6 /* Study_Chair 2.usdz in Resources */,
+				AD4FC4CE2EC9C2F80030A0C6 /* Lamp_Floor 2.usdz in Resources */,
+				AD4FC4CF2EC9C2F80030A0C6 /* sofa 2.usdz in Resources */,
+				AD4FC4D02EC9C2F80030A0C6 /* Study_Table 2.usdz in Resources */,
+				AD7215582EC5CB1B0010D686 /* 3d.usdz in Resources */,
+				AD4FC4E82EC9C5900030A0C6 /* Dressing_Table.usdz in Resources */,
+				AD4FC4DD2EC9C5620030A0C6 /* Bed.usdz in Resources */,
+				AD4FC4DE2EC9C5620030A0C6 /* Wall_Clock.usdz in Resources */,
+				AD4FC4DF2EC9C5620030A0C6 /* WardRobe.usdz in Resources */,
+				AD4FC4E02EC9C5620030A0C6 /* Pot.usdz in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AD6AA8752EC5C67E00A5A9D4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AD7215572EC5CB1B0010D686 /* 3d.usdz in Resources */,
+				AD4FC4C52EC9C2F80030A0C6 /* Table_Round.usdz in Resources */,
+				AD4FC4C62EC9C2F80030A0C6 /* BookShelf 2.usdz in Resources */,
+				AD4FC4D22EC9C54A0030A0C6 /* Painting.usdz in Resources */,
+				AD4FC4C72EC9C2F80030A0C6 /* Study_Chair 2.usdz in Resources */,
+				AD4FC4C82EC9C2F80030A0C6 /* Lamp_Floor 2.usdz in Resources */,
+				AD4FC4C92EC9C2F80030A0C6 /* sofa 2.usdz in Resources */,
+				AD4FC4D92EC9C5620030A0C6 /* Bed.usdz in Resources */,
+				AD4FC4DA2EC9C5620030A0C6 /* Wall_Clock.usdz in Resources */,
+				AD4FC4DB2EC9C5620030A0C6 /* WardRobe.usdz in Resources */,
+				AD4FC4DC2EC9C5620030A0C6 /* Pot.usdz in Resources */,
+				AD4FC4CA2EC9C2F80030A0C6 /* Study_Table 2.usdz in Resources */,
+				AD4FC4E72EC9C5900030A0C6 /* Dressing_Table.usdz in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AD6AA87F2EC5C67E00A5A9D4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AD7215592EC5CB1B0010D686 /* 3d.usdz in Resources */,
+				AD4FC4BF2EC9C2F80030A0C6 /* Table_Round.usdz in Resources */,
+				AD4FC4C02EC9C2F80030A0C6 /* BookShelf 2.usdz in Resources */,
+				AD4FC4D42EC9C54A0030A0C6 /* Painting.usdz in Resources */,
+				AD4FC4C12EC9C2F80030A0C6 /* Study_Chair 2.usdz in Resources */,
+				AD4FC4C22EC9C2F80030A0C6 /* Lamp_Floor 2.usdz in Resources */,
+				AD4FC4C32EC9C2F80030A0C6 /* sofa 2.usdz in Resources */,
+				AD4FC4E12EC9C5620030A0C6 /* Bed.usdz in Resources */,
+				AD4FC4E22EC9C5620030A0C6 /* Wall_Clock.usdz in Resources */,
+				AD4FC4E32EC9C5620030A0C6 /* WardRobe.usdz in Resources */,
+				AD4FC4E42EC9C5620030A0C6 /* Pot.usdz in Resources */,
+				AD4FC4C42EC9C2F80030A0C6 /* Study_Table 2.usdz in Resources */,
+				AD4FC4E62EC9C5900030A0C6 /* Dressing_Table.usdz in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AD6AA8652EC5C67A00A5A9D4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AD6AA8732EC5C67E00A5A9D4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AD6AA87D2EC5C67E00A5A9D4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		AD6AA8792EC5C67E00A5A9D4 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AD6AA8682EC5C67A00A5A9D4 /* 3d application */;
+			targetProxy = AD6AA8782EC5C67E00A5A9D4 /* PBXContainerItemProxy */;
+		};
+		AD6AA8832EC5C67E00A5A9D4 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AD6AA8682EC5C67A00A5A9D4 /* 3d application */;
+			targetProxy = AD6AA8822EC5C67E00A5A9D4 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		AD6AA8892EC5C67E00A5A9D4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = AB3JX6WS43;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		AD6AA88A2EC5C67E00A5A9D4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = AB3JX6WS43;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		AD6AA88C2EC5C67E00A5A9D4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "3d application/_d_application.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = AB3JX6WS43;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "-d-application-Info.plist";
+				INFOPLIST_KEY_LSApplicationCategoryType = NO;
+				INFOPLIST_KEY_NSCameraUsageDescription = "This app uses the camera to place virtual furniture in your room.";
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 15.3;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Vishant.-d-application";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				XROS_DEPLOYMENT_TARGET = 2.5;
+			};
+			name = Debug;
+		};
+		AD6AA88D2EC5C67E00A5A9D4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "3d application/_d_application.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = AB3JX6WS43;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "-d-application-Info.plist";
+				INFOPLIST_KEY_LSApplicationCategoryType = NO;
+				INFOPLIST_KEY_NSCameraUsageDescription = "This app uses the camera to place virtual furniture in your room.";
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 15.3;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Vishant.-d-application";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				XROS_DEPLOYMENT_TARGET = 2.5;
+			};
+			name = Release;
+		};
+		AD6AA88F2EC5C67E00A5A9D4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = AB3JX6WS43;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MACOSX_DEPLOYMENT_TARGET = 15.3;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Vishant.-d-applicationTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/3d application.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/3d application";
+				XROS_DEPLOYMENT_TARGET = 2.5;
+			};
+			name = Debug;
+		};
+		AD6AA8902EC5C67E00A5A9D4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = AB3JX6WS43;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MACOSX_DEPLOYMENT_TARGET = 15.3;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Vishant.-d-applicationTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/3d application.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/3d application";
+				XROS_DEPLOYMENT_TARGET = 2.5;
+			};
+			name = Release;
+		};
+		AD6AA8922EC5C67E00A5A9D4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = AB3JX6WS43;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MACOSX_DEPLOYMENT_TARGET = 15.3;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Vishant.-d-applicationUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TEST_TARGET_NAME = "3d application";
+				XROS_DEPLOYMENT_TARGET = 2.5;
+			};
+			name = Debug;
+		};
+		AD6AA8932EC5C67E00A5A9D4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = AB3JX6WS43;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MACOSX_DEPLOYMENT_TARGET = 15.3;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Vishant.-d-applicationUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TEST_TARGET_NAME = "3d application";
+				XROS_DEPLOYMENT_TARGET = 2.5;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AD6AA8642EC5C67A00A5A9D4 /* Build configuration list for PBXProject "3d application" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AD6AA8892EC5C67E00A5A9D4 /* Debug */,
+				AD6AA88A2EC5C67E00A5A9D4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AD6AA88B2EC5C67E00A5A9D4 /* Build configuration list for PBXNativeTarget "3d application" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AD6AA88C2EC5C67E00A5A9D4 /* Debug */,
+				AD6AA88D2EC5C67E00A5A9D4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AD6AA88E2EC5C67E00A5A9D4 /* Build configuration list for PBXNativeTarget "3d applicationTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AD6AA88F2EC5C67E00A5A9D4 /* Debug */,
+				AD6AA8902EC5C67E00A5A9D4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AD6AA8912EC5C67E00A5A9D4 /* Build configuration list for PBXNativeTarget "3d applicationUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AD6AA8922EC5C67E00A5A9D4 /* Debug */,
+				AD6AA8932EC5C67E00A5A9D4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = AD6AA8612EC5C67A00A5A9D4 /* Project object */;
+}
